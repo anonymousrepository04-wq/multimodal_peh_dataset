@@ -1,0 +1,5 @@
+file,file_size_mb,total_rows,Submission Title_homeless_count,Submission Title_homelessness_count,Submission Title_housing crisis_count,Submission Title_affordable housing_count,Submission Title_unhoused_count,Submission Title_houseless_count,Submission Title_housing insecurity_count,Submission Title_beggar_count,Submission Title_squatter_count,Submission Title_panhandler_count,Submission Title_soup kitchen_count,Comment_homeless_count,Comment_homelessness_count,Comment_housing crisis_count,Comment_affordable housing_count,Comment_unhoused_count,Comment_houseless_count,Comment_housing insecurity_count,Comment_beggar_count,Comment_squatter_count,Comment_panhandler_count,Comment_soup kitchen_count
+all_comments.csv,0.26,615,173.0,0.0,23.0,55.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,65.0,14.0,2.0,10.0,5.0,0.0,1.0,0.0,0.0,0.0,3.0
+statistics.csv,0.0,4,,,,,,,,,,,,,,,,,,,,,,
+filtered_comments.csv,0.05,79,60.0,0.0,6.0,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,65.0,14.0,2.0,10.0,5.0,0.0,1.0,0.0,0.0,0.0,3.0
+filtered_comments_deidentified.csv,0.04,79,,,,,,,,,,,,,,,,,,,,,,
